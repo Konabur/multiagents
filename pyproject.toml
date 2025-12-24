@@ -1,0 +1,12 @@
+[project]
+name = "agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aioxmpp>=0.13.3",
+    "matplotlib>=3.10.8",
+    "networkx>=3.4.2",
+    "spade>=4.1.2",
+]

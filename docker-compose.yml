@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  xmpp:
+    image: ejabberd/ecs:latest
+    container_name: ejabberd
+    restart: unless-stopped
+    ports:
+      - "5222:5222"
+      - "5280:5280"
+    environment:
+      - EJABBERD_DOMAIN=localhost
+      - EJABBERD_LOGLEVEL=info
+    volumes:
+      - ejabberd_data:/home/ejabberd/database
+
+volumes:
+  ejabberd_data:
